@@ -20,3 +20,7 @@ python3 main.py
 
 Writes the line to `entry.txt` inside `MAKEFUN_OUTPUT_DIR` (falling
 back to `OUTPUT_DIR`, then `/output`). Standard library only.
+
+Gate guard: `main.py` asserts the entry is a single line of 1 to 139
+characters before writing, matching the competition gate. The output
+folder is created recursively and never deleted.
